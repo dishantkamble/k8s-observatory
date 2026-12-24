@@ -142,7 +142,7 @@ jobs:
 
     - name: Generate Release change-log
       id: change-log
-      uses: release-drafter/release-drafter@v7
+      uses: release-drafter/release-drafter@v8
       with:
         name: ${{ needs.versioning.outputs.version }}
         tag: ${{ needs.versioning.outputs.version }}
